@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "665702486202",
+    "project_id": "yourbus-180f8",
+    "storage_bucket": "yourbus-180f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665702486202:android:b9090b444889aedd11b283",
+        "android_client_info": {
+          "package_name": "com.yourbus.bus_timetable"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhkcCsWvRYm9sGe9cRACMwUHFU1bm-h-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

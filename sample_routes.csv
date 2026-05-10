@@ -1,0 +1,6 @@
+Bus Name,Bus Type,Duration,Full Price,Tags,Stop Sequence (Stop:City:State:Time:Price|...)
+Haryana Roadways,Express,3h 15m,240,Fastest;AC,Cyber Hub:Gurugram:Haryana:08:30 AM:0|ISBT Sector 43:Chandigarh:Chandigarh_City:11:45 AM:240
+Himachal Roadways,Ordinary,3h 45m,185,Daily,Haroli:Una:Himachal_Pradesh:09:00 AM:0|ISBT Sector 43:Chandigarh:Chandigarh_City:12:45 PM:185
+HRTC,Volvo,6h 00m,550,Night;Luxury,Victory Tunnel:Shimla:Himachal_Pradesh:11:30 PM:0|ISBT Sector 43:Chandigarh:Chandigarh_City:05:30 AM:550
+CTU,AC,3h 30m,310,Comfort;AC,ISBT Sector 17:Chandigarh:Chandigarh_City:10:00 AM:0|IFFCO Chowk:Gurugram:Haryana:01:30 PM:310
+Experimental Route,Express,2h 00m,150,Test,Haroli:Una:Himachal_Pradesh:10:00 AM:0|Mehatpur:Una:Himachal_Pradesh:10:30 AM:30|Lathiani:Una:Himachal_Pradesh:11:30 AM:100|ISBT Sector 43:Chandigarh:Chandigarh_City:12:00 PM:150
